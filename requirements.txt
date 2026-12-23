@@ -1,0 +1,13 @@
+arfpy==0.1.1
+ctgan==0.13.0
+forestdiffusion==1.0.6
+lightgbm==4.7.0
+nrgboost==0.0.3
+numpy==2.4.6
+pandas==3.1.2
+pyarrow==27.0.0
+scikit-learn==1.9.1
+scipy==1.17.1
+torch==2.16.0
+utrees==0.3.0
+xgboost==3.2.0
